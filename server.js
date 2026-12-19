@@ -17,7 +17,7 @@ const io = new Server(server, {
 const rooms = new Map();
 const MAX_PLAYERS = 4;
 
-app.use(express.json());
+app.use(express.static("public"));
 
 app.get("/", (req, res) => {
   res.json({
